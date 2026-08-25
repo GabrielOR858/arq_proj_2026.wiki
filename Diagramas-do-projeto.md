@@ -1,4 +1,4 @@
-![alt](url)
+
 **DIAGRAMA DE CLASSES**
 <img width="683" height="1473" alt="Diagrama de classes" src="https://github.com/user-attachments/assets/b482abdd-865b-44fd-805e-150f3cba756d" />
 
