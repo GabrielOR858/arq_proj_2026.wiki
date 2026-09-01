@@ -8,7 +8,8 @@
 
 **DIAGRAMA DE ESTADO 2 (CONTRAPROPOSTA)**
 
-<img width="784" height="517" alt="DiagramaEstadoContraproposta(1)" src="https://github.com/user-attachments/assets/167e5faa-2466-45bf-b81b-751fd688d841" />
+<img width="619" height="408" alt="DiagramaEstadoContraProp" src="https://github.com/user-attachments/assets/82078b45-5dc9-4dc6-9428-cc09048e8fd1" />
+
 
 **DIAGRAMA DE SEQUENCIA 1** 
 
