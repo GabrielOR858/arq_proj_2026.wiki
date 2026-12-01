@@ -1,5 +1,6 @@
 **DIAGRAMA DE CLASSES**
 
-<img width="1063" height="1660" alt="DiagramaClasse(1)" src="https://github.com/user-attachments/assets/142b1ac0-c997-4ba3-8b51-408d35851de0" />
 
 
+
+<img width="1568" height="1674" alt="01-classes-dominio" src="https://github.com/user-attachments/assets/c65608dd-e90d-4977-b4d7-568947317de9" />
